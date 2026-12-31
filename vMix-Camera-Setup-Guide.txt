@@ -1,0 +1,28 @@
+CueFrame -> vMix Camera Setup Checklist
+=======================================
+
+Configured Camera Profile
+-------------------------
+Camera Name     : CueFrame Video Out
+Resolution      : 1920 x 1080
+Frame Rate      : 30 fps
+Pixel Format    : NV12
+Color Space     : Rec.709
+Audio Device    : CueFrame Audio Out
+Audio Format    : 48000 Hz, Stereo, 24-bit PCM
+Audio Sync      : 0 ms delay
+OBS / FFmpeg    : Not required (native DirectShow filter)
+
+How to Install & Select Under vMix -> Camera
+--------------------------------------------
+1. Unzip CueFrame-vMix-DirectShow-Installer-Kit.zip to C:\CueFrameKit.
+2. Install Visual Studio 2022 Build Tools (C++ workload) and CMake.
+   (Optional: install Inno Setup 6 to also generate standalone CueFrameSetup.exe.)
+3. Right-click installer\Build-And-Install.bat -> Run as administrator.
+4. Restart vMix so it scans Windows DirectShow Video Input Devices.
+5. In vMix click Add Input -> Camera.
+6. Camera       : "CueFrame Video Out"
+7. Resolution   : 1920x1080
+8. Frame Rate   : 30
+9. Video Format : NV12
+10. Click OK — you will immediately see the calibrated 1080p signal inside vMix.

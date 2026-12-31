@@ -1,0 +1,66 @@
+{
+  "application": "CueFrame Broadcast Browser",
+  "schema": 1,
+  "appUrl": "https://ais-dev-472zfg7my6qesi64b4emoh-985165676527.asia-southeast1.run.app",
+  "video": {
+    "virtualDeviceName": "CueFrame Video Out",
+    "width": 1920,
+    "height": 1080,
+    "frameRate": 30,
+    "pixelFormat": "NV12",
+    "colorSpace": "Rec.709",
+    "scaleMode": "fit",
+    "hardwareAcceleration": true,
+    "throttleWhenHidden": true
+  },
+  "audio": {
+    "virtualDeviceName": "CueFrame Audio Out",
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "bitDepth": 24,
+    "syncDelayMs": 0,
+    "defaultVolume": 0.85,
+    "muted": false
+  },
+  "directShow": {
+    "clsid": "{C4E9F1A2-7B3D-4E58-9A21-6D0F8E3B5C01}",
+    "filterName": "CueFrame Video Out",
+    "audioFilterName": "CueFrame Audio Out",
+    "sharedMemoryName": "Local\\CueFrameVideoFrame_v1",
+    "requireObs": false,
+    "requireFfmpeg": false,
+    "transport": "Named shared memory -> DirectShow IBaseFilter (PIN_CATEGORY_CAPTURE)"
+  },
+  "sources": [
+    {
+      "name": "YouTube (rFok_aRt95I)",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=rFok_aRt95I",
+      "favorite": false
+    },
+    {
+      "name": "SMPTE 1080p Test Signal",
+      "type": "signal",
+      "url": "internal://smpte-1080p",
+      "favorite": true
+    },
+    {
+      "name": "Program Standby Slate",
+      "type": "standby",
+      "url": "internal://standby-slate",
+      "favorite": true
+    },
+    {
+      "name": "YouTube Live — NASA Earth Feed",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=21X5lGlDOfg",
+      "favorite": true
+    },
+    {
+      "name": "Web Graphic — Time.is Studio Clock",
+      "type": "web",
+      "url": "https://time.is/",
+      "favorite": false
+    }
+  ]
+}
